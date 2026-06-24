@@ -1,0 +1,20 @@
+{
+  "name": "wellness-companion",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@wellness/web",
+    "dev:mobile": "npm run start --workspace=@wellness/mobile",
+    "build:web": "npm run build --workspace=@wellness/web",
+    "build:shared": "npm run build --workspace=@wellness/shared",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
