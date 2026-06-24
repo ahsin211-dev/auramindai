@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --wellness-bg: #f8f6f3;
+  --wellness-primary: #6b8f71;
+  --wellness-secondary: #a8c5a0;
+  --wellness-accent: #d4a574;
+  --wellness-text: #2d3436;
+  --wellness-muted: #636e72;
+}
+
+body {
+  background: var(--wellness-bg);
+  color: var(--wellness-text);
+}

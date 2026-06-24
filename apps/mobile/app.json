@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "AuraWell",
+    "slug": "aurawell",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "aurawell",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f8f6f3"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aurawell.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "AuraWell uses your camera for optional mood check-in scans. This is not a medical assessment.",
+        "NSMotionUsageDescription": "AuraWell can use motion detection to greet you when you open the app."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#f8f6f3"
+      },
+      "package": "com.aurawell.app",
+      "permissions": ["CAMERA", "VIBRATE", "RECEIVE_BOOT_COMPLETED"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow AuraWell to use your camera for optional mood check-in scans."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#6b8f71"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
